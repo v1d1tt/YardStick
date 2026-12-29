@@ -26,7 +26,7 @@
     "metrics": "node scripts/metrics/run.ts"
   },
   "dependencies": {
-    "@fontsource-variable/national-park": "5.3.1",
+    "@fontsource-variable/national-park": "6.0.0",
     "@google/model-viewer": "4.4.0",
     "idb-keyval": "6.3.0",
     "vue": "3.5.48",
